@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Royal Caterers",
+    "location": "Mumbai",
+    "pricePerPlate": 700,
+    "cuisines": ["North Indian", "Chinese"],
+    "rating": 4.5
+  },
+  {
+    "id": "2",
+    "name": "Food Paradise",
+    "location": "Pune",
+    "pricePerPlate": 1000,
+    "cuisines": ["Italian", "South Indian"],
+    "rating": 4.8
+  },
+  {
+    "id": "3",
+    "name": "Taste of India",
+    "location": "Nashik",
+    "pricePerPlate": 850,
+    "cuisines": ["Gujarati", "Punjabi"],
+    "rating": 4.3
+  }
+]
